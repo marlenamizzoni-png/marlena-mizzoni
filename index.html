@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marlena Mizzoni — Graphic &amp; UX Designer</title>
+  <meta name="claude:search" content="A personal design portfolio for a graphic and UX designer. Visitors scroll a playful desktop of project folders that tidy themselves into a row, then browse editorial case studies in branding, packaging, illustration, posters, social media and app design, a playground of experiments, an about story and a contact ending. Bold electric blue type on cool white, with a red and yellow finale.">
+  <meta name="description" content="Marlena Mizzoni is a graphic and UX designer. Brand identity, packaging, illustration and app design — made with care, and a few happy accidents.">
+  <meta property="og:title" content="Marlena Mizzoni — Graphic & UX Designer">
+  <meta property="og:description" content="Brand identity, packaging, illustration and app design — made with care, and a few happy accidents.">
+  <meta property="og:image" content="images/grain-lemon.webp">
+  <meta name="theme-color" content="#f3f3f5">
+  <link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ================= HEADER ================= -->
+<header class="site-head" id="head">
+  <a class="logo" href="#top" aria-label="Marlena Mizzoni, back to home"><b>marlena</b> <span class="kind">mizzoni</span></a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#playground">Playground</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a class="li-link" data-linkedin href="https://www.linkedin.com/in/marlena-mizzoni-2b2802352/" target="_blank" rel="noopener">LinkedIn ↗</a>
+  </nav>
+</header>
+
+<div class="wipe" id="wipe" aria-hidden="true"></div>
+
+<main id="main">
+<div id="home">
+
+  <!-- ---------- HERO: a messy desktop that tidies itself as you scroll ---------- -->
+  <section class="hero" id="top" aria-label="Introduction">
+    <div class="hero-stage wrap" id="stage">
+      <div class="hero-top">
+        <p><strong>Marlena Mizzoni</strong><br>Graphic designer &amp; UX designer</p>
+        <p>Brand identity, packaging, illustration,<br class="d"> posters and apps. Looking for<br class="d"> my next design role.</p>
+      </div>
+
+      <h1 class="headline" aria-label="Chaos, kindly.">
+        <span class="loud" id="chaos" aria-hidden="true">chaos,</span>
+        <span class="kind" aria-hidden="true">kindly.</span>
+      </h1>
+
+      <div class="dock" id="dock"><span class="tidy-hint" id="hint">Scroll to tidy up</span></div>
+
+      <div class="hero-foot">
+        <p>I make brands, packaging, posters and apps that feel thoughtful and real. I care about the big idea <em>and</em> the tiny details, and I've learned to love the happy accidents in between.</p>
+        <button class="undo" id="undo" type="button" aria-describedby="undoHint"><kbd>⌘Z</kbd> Make a happy accident</button>
+        <span class="sr" id="undoHint">Scatters the project folders across the screen again. You can also press Command or Control plus Z.</span>
+      </div>
+
+      <!-- Project folders. data-mess = where each one sits when messy:
+           left %, top %, tilt in degrees. Scrolling lines them up in the dock. -->
+      <nav class="folders" id="folders" aria-label="Projects">
+        <a class="folder" href="#grain" data-mess="58,16,9"><span class="f-icon"><span class="f-back"></span><span class="f-paper"><img src="images/grain-box.webp" alt="" width="924" height="917"></span><span class="f-front"></span></span><span class="f-name">GRAIN</span></a>
+        <a class="folder" href="#skillit" data-mess="38,30,-11"><span class="f-icon"><span class="f-back"></span><span class="f-paper"><img src="images/skillit-discover.webp" alt="" width="402" height="874"></span><span class="f-front"></span></span><span class="f-name">Skillit</span></a>
+        <a class="folder" href="#whwf" data-mess="78,38,-6"><span class="f-icon"><span class="f-back"></span><span class="f-paper"><img src="images/whwf-teach.webp" alt="" width="1200" height="1600"></span><span class="f-front"></span></span><span class="f-name">Women Helping Women</span></a>
+        <a class="folder" href="#cleanaf" data-mess="6,56,6"><span class="f-icon"><span class="f-back"></span><span class="f-paper"><img src="images/cleanaf-van.webp" alt="" width="1800" height="1200"></span><span class="f-front"></span></span><span class="f-name">Clean AF</span></a>
+        <a class="folder" href="#knrd" data-mess="54,55,15"><span class="f-icon"><span class="f-back"></span><span class="f-paper"><img src="images/knrd-cover.webp" alt="" width="768" height="1116"></span><span class="f-front"></span></span><span class="f-name">KNRD</span></a>
+        <a class="folder" href="#indaba" data-mess="86,12,4"><span class="f-icon"><span class="f-back"></span><span class="f-paper"><img src="images/indaba-shake.webp" alt="" width="900" height="1600"></span><span class="f-front"></span></span><span class="f-name">Indaba Coffee</span></a>
+        <a class="folder" href="#whatsapp" data-mess="24,64,-8"><span class="f-icon"><span class="f-back"></span><span class="f-paper"><img src="images/whatsapp-home.webp" alt="" width="540" height="1170"></span><span class="f-front"></span></span><span class="f-name">WhatsApp</span></a>
+      </nav>
+    </div>
+  </section>
+
+  <!-- ---------- MANIFESTO ---------- -->
+  <section class="rules" aria-labelledby="rulesTitle">
+    <div class="wrap">
+      <div class="rules-head">
+        <h2 id="rulesTitle" data-reveal="mask"><span class="loud">four rules</span> <span class="kind">I design by</span></h2>
+        <p>Pulled from my personal manifesto, <em>Chaos, Kindly</em>. It's the closest thing I have to a process.</p>
+      </div>
+      <ol class="rules-list">
+        <li data-reveal><span class="num loud" aria-hidden="true">01</span><h3>the little things.</h3><p>At our core, we're all the same, just seeing the world through different lenses. I notice the little things, and every story matters.</p></li>
+        <li data-reveal><span class="num loud" aria-hidden="true">02</span><h3>stop replicating.</h3><p>Chasing perfection from one point of view dulls your work. It starts to feel like a copy of someone else. The key is finding your own voice.</p></li>
+        <li data-reveal><span class="num loud" aria-hidden="true">03</span><h3>perfectionism.</h3><p>To me, being a perfectionist just means you care. You want to do your best and be seen for it. But let go a little.</p></li>
+        <li data-reveal><span class="num loud" aria-hidden="true">04</span><h3>cmd + z is overrated.</h3><p>When I mess something up, I often end up loving it more. Happy accidents aren't mistakes. They're sparks of creativity you didn't know were there.</p></li>
+      </ol>
+      <div class="rules-foot"><button class="text-btn" type="button" data-zoom="images/play-manifesto.webp" data-cap="Chaos, Kindly. My personal design manifesto, set as a poster.">See the full manifesto poster</button></div>
+    </div>
+  </section>
+
+  <!-- ---------- WORK ---------- -->
+  <section class="work wrap" id="work" aria-labelledby="workTitle">
+    <div class="section-head">
+      <h2 id="workTitle" data-reveal="mask"><span class="loud">work</span><span class="kind">selected</span></h2>
+      <p>Seven projects across branding, packaging, illustration and UX. Each one opens into the full&nbsp;story.</p>
+    </div>
+
+    <a class="feature" href="#grain" data-reveal>
+      <div class="feature-text">
+        <div class="tags"><span class="tag">Brand identity</span><span class="tag">Packaging</span></div>
+        <div>
+          <h3 class="loud">GRAIN</h3>
+          <p>A brand and packaging system for a small-batch seasoning line. No clutter, no filler.</p>
+        </div>
+        <span class="go">See the project</span>
+      </div>
+      <div class="feature-media"><img src="images/grain-lemon.webp" alt="Three green Lemon Herb GRAIN seasoning boxes on a marble kitchen counter beside lemons and herbs" width="1390" height="1043" loading="lazy"></div>
+      <div class="band" aria-hidden="true"></div>
+    </a>
+
+    <div class="pair">
+      <a class="card card-skillit" href="#skillit" data-reveal>
+        <div class="card-media">
+          <div class="device island"><div class="screen"><img src="images/skillit-onboarding.webp" alt="Skillit welcome screen reading Cook anything, one skill at a time" width="402" height="874" loading="lazy"></div></div>
+          <div class="device island"><div class="screen"><img src="images/skillit-discover.webp" alt="Skillit discover feed with recipe cards" width="402" height="874" loading="lazy"></div></div>
+        </div>
+        <h3 class="loud">Skillit</h3>
+        <p>A recipe app that teaches you to cook one skill at a time. A UX case study, from user interviews to high-fidelity screens.</p>
+        <span class="tag">UX/UI case study</span>
+      </a>
+      <a class="card card-whwf" href="#whwf" data-reveal>
+        <div class="card-media">
+          <img src="images/whwf-fence.webp" alt="The Teach others they can poster clipped to a chain-link fence in a city" width="1800" height="1200" loading="lazy">
+          <img class="badge" src="images/whwf-share.webp" alt="" width="1200" height="1600" loading="lazy">
+        </div>
+        <h3 class="loud">Women <span class="nw">Helping Women</span></h3>
+        <p>A two-poster series about passing strength from one woman to the next, illustrated and lettered by hand.</p>
+        <span class="tag">Poster series · Solo project</span>
+      </a>
+    </div>
+
+    <ul class="index" id="index">
+      <li><a href="#cleanaf" data-preview="images/cleanaf-van.webp">
+        <img class="thumb" src="images/cleanaf-van.webp" alt="" width="1800" height="1200" loading="lazy">
+        <h3 class="loud">Clean AF</h3><span class="what">Brand identity for a Scottsdale car detailing business</span><span class="tag">Client project · 2025</span></a></li>
+      <li><a href="#knrd" data-preview="images/knrd-cover.webp">
+        <img class="thumb" src="images/knrd-cover.webp" alt="" width="768" height="1116" loading="lazy">
+        <h3 class="loud">KNRD</h3><span class="what">Fish illustrations carried across a print campaign</span><span class="tag">Class project · Real partners</span></a></li>
+      <li><a href="#indaba" data-preview="images/indaba-collab.webp">
+        <img class="thumb" src="images/indaba-collab.webp" alt="" width="900" height="1600" loading="lazy">
+        <h3 class="loud">Indaba Coffee</h3><span class="what">Social media for a local coffee shop</span><span class="tag">Class proposal</span></a></li>
+      <li><a href="#whatsapp" data-preview="images/whatsapp-home.webp">
+        <img class="thumb" src="images/whatsapp-home.webp" alt="" width="540" height="1170" loading="lazy">
+        <h3 class="loud">WhatsApp, rethought</h3><span class="what">A friendlier take on a familiar app</span><span class="tag">UI study</span></a></li>
+    </ul>
+  </section>
+
+  <!-- ---------- PLAYGROUND ---------- -->
+  <section class="play" id="playground" aria-labelledby="playTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="playTitle" data-reveal="mask"><span class="loud">play</span><span class="kind">ground</span></h2>
+        <p>Class pieces, side quests and experiments. Click any piece to see it&nbsp;bigger.</p>
+      </div>
+      <div class="play-grid">
+        <figure class="pc p1" data-reveal>
+          <button class="piece" type="button" data-zoom="images/play-newyorker.webp" data-cap="Magazine cover illustration. A class concept, not affiliated with The New Yorker." aria-label="View magazine cover illustration larger"><img src="images/play-newyorker.webp" alt="Bright illustrated magazine cover of a melting jazz bar scene in orange, teal and pink" width="1100" height="1500" loading="lazy"></button>
+          <figcaption><b>Jazz bar cover</b><span>Cover illustration</span></figcaption>
+        </figure>
+        <figure class="pc p2" data-reveal>
+          <button class="piece" type="button" data-zoom="images/play-dalmatians.webp" data-cap="Book jacket redesign for 101 Dalmatians. Front cover." aria-label="View book jacket larger"><img src="images/play-dalmatians.webp" alt="Black, white and red book cover with a stylized Dalmatian and the number 101" width="1000" height="1060" loading="lazy"></button>
+          <figcaption><b>101 Dalmatians</b><span>Book jacket redesign</span></figcaption>
+        </figure>
+        <figure class="pc p3" data-reveal>
+          <button class="piece" type="button" data-zoom="images/play-manifesto.webp" data-cap="Chaos, Kindly. My personal design manifesto, set as a poster." aria-label="View manifesto poster larger"><img src="images/play-manifesto.webp" alt="Pink and black typographic poster with the words chaos and kindly and four numbered rules" width="1100" height="1424" loading="lazy"></button>
+          <figcaption><b>Chaos, Kindly</b><span>Manifesto poster</span></figcaption>
+        </figure>
+        <figure class="pc p5" data-reveal>
+          <button class="piece" type="button" data-zoom="images/play-kobe-print.webp" data-cap="Kobe Bryant tribute poster. A personal piece, not affiliated with the Lakers or the NBA." aria-label="View Kobe tribute poster larger"><img src="images/play-kobe-print.webp" alt="Poster of a basketball player mid-dunk in blue tones with a signature-style script and a halftone basketball" width="1100" height="1630" loading="lazy"></button>
+          <figcaption><b>In pursuit</b><span>Tribute poster</span></figcaption>
+        </figure>
+        <figure class="pc p6" data-reveal>
+          <button class="piece" type="button" data-zoom="images/play-comic.webp" data-cap="Randy clocked out. A one-page comic about a waiter, a banana peel and a very bad night." aria-label="View comic page larger"><img src="images/play-comic.webp" alt="Four-panel comic of a yellow waiter carrying drinks, slipping on a banana peel and dropping the tray" width="1100" height="1575" loading="lazy"></button>
+          <figcaption><b>Randy clocked out</b><span>Comic page</span></figcaption>
+        </figure>
+        <figure class="pc p7" data-reveal>
+          <button class="piece" type="button" data-zoom="images/play-kobe-grid.webp" data-cap="Pop-art portrait series. A personal tribute, not affiliated with the Lakers or the NBA." aria-label="View pop-art portrait series larger"><img src="images/play-kobe-grid.webp" alt="Four pop-art portraits of the same face looking up, in yellow, pink, red and teal" width="1100" height="1354" loading="lazy"></button>
+          <figcaption><b>Four colorways</b><span>Pop-art portraits</span></figcaption>
+        </figure>
+        <figure class="pc p4" data-reveal>
+          <button class="piece" type="button" data-zoom="images/play-ink.webp" data-cap="Pen and ink study. Pattern, line weight and a lot of patience." aria-label="View ink drawing larger"><img src="images/play-ink.webp" alt="Dense black and white pen drawing of flowing shapes, checkerboards and hatching" width="1600" height="1325" loading="lazy"></button>
+          <figcaption><b>Ink study</b><span>Pen on paper</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- ABOUT: one continuous story ---------- -->
+  <section class="about wrap" id="about" aria-labelledby="aboutTitle">
+    <div class="about-grid">
+      <figure class="about-photo" data-reveal="img"><img src="images/about-little.webp" alt="Marlena as a little girl in a tutu, posing with her hands on her head" width="700" height="978" loading="lazy"></figure>
+      <div class="about-text">
+        <h2 id="aboutTitle" class="loud" data-reveal="mask">where it <em>all began.</em></h2>
+        <p class="lead" data-reveal>Creativity has always been a big part of my life. I danced for 17 years growing up, which taught me discipline, time management, and how to express myself in a meaningful way.</p>
+        <p data-reveal>Those skills carried naturally into my design work, and they still shape how I approach every project. Today I'm a graphic designer, UX designer and all-around creative person who genuinely loves making things that feel thoughtful and real.</p>
+        <p data-reveal>I studied Visual Communication Design and earned a UX certificate at Eastern Washington University, where I learned that good design isn't just about how something looks. It's about how it works, how it feels, and how it connects with people.</p>
+        <p data-reveal>Whether I'm working on a client project, a personal piece, or even something as small as a handmade card, I put intention, care and personality into everything I create. I get excited about big ideas, but I also genuinely enjoy refining the smallest details to make something feel just right.</p>
+        <p data-reveal>I aim to bring that balance of creativity and practicality to every project I take on. I'm so excited for what comes next, and eager to try new things and have fun while doing it.</p>
+        <p class="sign" data-reveal>Marlena</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------- CONTACT ---------- -->
+  <section class="contact" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div>
+          <h2 id="contactTitle" data-reveal="mask"><span class="loud">let's make something</span> <span class="kind">kindly chaotic.</span></h2>
+          <p class="sub">Have a role, a project or just a good idea? I'd love to hear about it. Thanks so much for being here and taking the time to look through my&nbsp;work.</p>
+          <div class="mail-row">
+            <a class="mail" href="mailto:marlenamizzoni@gmail.com">marlenamizzoni@gmail.com</a>
+            <button class="text-btn" type="button" id="copyMail" data-email="marlenamizzoni@gmail.com">Copy email</button>
+            <span class="copied" id="copied" role="status" aria-live="polite"></span>
+          </div>
+          <div class="contact-actions">
+            <a class="pill solid" data-linkedin href="https://www.linkedin.com/in/marlena-mizzoni-2b2802352/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
+            <a class="pill" href="mailto:marlenamizzoni@gmail.com">Have an idea? Let's create</a>
+          </div>
+        </div>
+        <figure class="contact-photo" data-reveal="img"><img src="images/about-portrait.webp" alt="Black and white portrait of Marlena in a black blazer, smiling" width="936" height="941" loading="lazy"><figcaption>see you soon!</figcaption></figure>
+      </div>
+      <footer class="foot">
+        <span>© 2026 Marlena Mizzoni. Designed with care and a few happy accidents.</span>
+        <a class="to-top" href="#top"><svg viewBox="0 0 48 60" aria-hidden="true"><path class="loop" d="M6 56 C 24 58 34 46 26 38 C 18 30 8 42 20 46 C 34 50 38 30 36 8"/><path d="M26 16 L36 5 L45 17"/></svg><span>back to the top</span></a>
+      </footer>
+    </div>
+  </section>
+</div><!-- /home -->
+
+
+<!-- =========================================================
+     PROJECT PAGES — all use the same layout:
+     .case-bar → h1 → .case-intro (lede + facts) → cover → .chap sections → .next
+     A chapter is: <section class="chap"> with .chap-text (sticky words, left)
+     and .chap-work (images, right). Only --ac (accent) changes per project.
+     ========================================================= -->
+
+<!-- ================= 01 GRAIN ================= -->
+<article class="case" id="grain" hidden style="--ac:#eb5844">
+  <div class="wrap">
+    <div class="case-bar"><a class="back" href="#work">All work</a><span class="count"><i></i>01 / 07</span></div>
+    <h1 class="loud" data-reveal="mask">GRAIN</h1>
+    <div class="case-intro">
+      <p class="lede">A seasoning brand built on one honest idea: no clutter, no chemicals, just grain.</p>
+      <dl class="facts-list">
+        <div><dt>Type</dt><dd>Concept project</dd></div>
+        <div><dt>Work</dt><dd>Brand identity, packaging, illustration</dd></div>
+        <div><dt>Tools</dt><dd>Adobe Illustrator</dd></div>
+      </dl>
+    </div>
+  </div>
+  <figure class="cover" data-reveal="img"><img src="images/grain-lemon.webp" alt="Lemon Herb GRAIN boxes on a sunny green kitchen counter" width="1390" height="1043"></figure>
+  <div class="wrap">
+    <section class="chap">
+      <div class="chap-text"><h2 class="loud">the idea</h2>
+        <p>GRAIN is a fictional small-batch seasoning line. I wanted the brand to feel the way the product should: clean, bold and earthy, with nothing extra.</p>
+        <p>Everything grows from the wordmark. Its curves became a pattern, and the pattern runs through every box, color and illustration.</p></div>
+      <div class="chap-work">
+        <figure class="shot" data-reveal="img"><img src="images/grain-wordmark.webp" alt="The lowercase GRAIN wordmark set on a construction grid" width="1650" height="1275" loading="lazy"></figure>
+        <figure class="shot" data-reveal="img"><img src="images/grain-pattern-build.webp" alt="Diagram showing the pattern pulled apart into single teardrop shapes and rebuilt in color" width="1650" height="1275" loading="lazy"></figure>
+      </div>
+    </section>
+    <section class="chap">
+      <div class="chap-text"><h2 class="loud">color as a flavor code</h2>
+        <p>Each flavor gets its own color, so you can find yours on the shelf without reading a word. A bold condensed serif, Ohno Fatface Condensed, pairs with a playful monospace, Tchig Mono.</p>
+        <p>I tested every color pairing for contrast. Some combinations "vibrate" and strain your eyes, so the guide only pairs the darker versions together.</p></div>
+      <div class="chap-work">
+        <figure class="shot" data-reveal="img"><img src="images/grain-palette.webp" alt="Four pattern tiles in red, purple, green and pink with their hex codes" width="1650" height="1275" loading="lazy"></figure>
+        <div class="duo">
+          <figure class="shot" data-reveal="img"><img src="images/grain-flavors.webp" alt="Flat illustrations of a lemon, a garlic bulb and a chili labeled with the three flavors" width="1650" height="1275" loading="lazy"></figure>
+          <figure class="shot" data-reveal="img"><img src="images/grain-contrast.webp" alt="Color pairing chart showing good contrast pairs and vibrating pairs to avoid" width="1650" height="1275" loading="lazy"></figure>
+        </div>
+        <figure class="shot" data-reveal="img"><img src="images/grain-type.webp" alt="Ohno Fatface Condensed type specimen on red" width="1650" height="1275" loading="lazy"></figure>
+      </div>
+    </section>
+    <section class="chap">
+      <div class="chap-text"><h2 class="loud">from flat to box</h2>
+        <p>I built a real dieline for the boxes, with tuck flaps, a glue flap and a thumb notch, so the design works as a physical package and not just a picture of one.</p></div>
+      <div class="chap-work">
+        <figure class="shot" data-reveal="img"><img src="images/grain-dieline.webp" alt="Flat Black Garlic box artwork next to its labeled dieline template" width="1650" height="1275" loading="lazy"></figure>
+        <div class="duo">
+          <figure class="shot" data-reveal="img"><img src="images/grain-box.webp" alt="A Black Garlic GRAIN box floating over a warm patterned background" width="924" height="917" loading="lazy"></figure>
+          <figure class="shot" data-reveal="img"><img src="images/grain-system.webp" alt="Brand board of pattern tiles, the wordmark on green, and a kitchen photo" width="1650" height="1275" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+  </div>
+  <a class="next" href="#skillit" style="--next:#7f9a76"><div class="wrap"><span>Next project</span><strong>Skillit</strong></div></a>
+</article>
+
+<!-- ================= 02 SKILLIT ================= -->
+<article class="case" id="skillit" hidden style="--ac:#7f9a76">
+  <div class="wrap">
+    <div class="case-bar"><a class="back" href="#work">All work</a><span class="count"><i></i>02 / 07</span></div>
+    <h1 class="loud" data-reveal="mask">Skillit</h1>
+    <div class="case-intro">
+      <p class="lede">A recipe app that teaches you to cook anything, one skill at a time.</p>
+      <dl class="facts-list">
+        <div><dt>Type</dt><dd>UX/UI case study, mobile app concept</dd></div>
+        <div><dt>Work</dt><dd>UX research, UX/UI design</dd></div>
+        <div><dt>Tools</dt><dd>Figma</dd></div>
+      </dl>
+    </div>
+  </div>
+  <div class="stage" data-reveal>
+    <div class="device island"><div class="screen"><img src="images/skillit-onboarding.webp" alt="Welcome screen: Cook anything, one skill at a time, with a Get started button" width="402" height="874"></div></div>
+    <div class="device island"><div class="screen"><img src="images/skillit-discover.webp" alt="Discover screen with a staggered feed of recipe cards by skill level" width="402" height="874"></div></div>
+    <div class="device island"><div class="screen"><img src="images/skillit-ingredients.webp" alt="Recipe screen for burrata with a cooking reel and an ingredients checklist" width="402" height="874"></div></div>
+    <div class="device island"><div class="screen"><img src="images/skillit-profile.webp" alt="Profile screen with recipes cooked, a day streak, a skill level and achievement badges" width="402" height="874"></div></div>
+  </div>
+  <div class="wrap">
+    <section class="chap">
+      <div class="chap-text"><h2 class="loud">the problem</h2>
+        <p>Recipes are everywhere, but learning to actually cook is scattered across saved posts, videos and screenshots. I wanted an app where finding recipes, making lists and learning new skills felt easy and fun.</p>
+        <p>I started with user interviews and personas to shape the flow. The biggest inspiration was how I already use Pinterest to collect ideas, so the heart of Skillit became a Pinterest-style feed made for food, plus short cooking reels and bite-sized skill lessons.</p></div>
+      <div class="chap-work"><blockquote>"Cook anything, one skill at a time."</blockquote></div>
+    </section>
+    <section class="chap">
+      <div class="chap-text"><h2 class="loud">version one</h2>
+        <p>Skillit started as the final project in my first UX class. The first version was green and built for an iPhone 8. Coming back to it later, the "fresh" green felt outdated, so I explored new palettes and pushed toward something warmer and more editorial, like a well-loved cookbook.</p></div>
+      <div class="chap-work">
+        <div class="duo">
+          <figure class="shot" data-reveal="img"><img src="images/skillit-v1-phone.webp" alt="The first Skillit version: a teal recipe app login screen on an iPhone 8" width="310" height="610" loading="lazy" style="max-width:15rem"><figcaption>Where it started.</figcaption></figure>
+          <figure class="shot" data-reveal="img"><img src="images/skillit-v1-palettes.webp" alt="Two palette studies: the original greens next to a blue and orange set" width="730" height="474" loading="lazy"><figcaption>Rethinking the palette.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+    <section class="chap">
+      <div class="chap-text"><h2 class="loud">the system</h2>
+        <p>Cream, terracotta, sage and saffron, with soft shadows and no harsh blacks. Instrument Serif gives headlines a cookbook feel and Geist keeps small text clear, all on an 8-point grid.</p>
+        <p>Recipes split into Ingredients, Steps and Notes, so you only see what you need while your hands are busy. Streaks, levels and badges make practice feel like progress.</p></div>
+      <div class="chap-work">
+        <figure class="shot panel" data-reveal="img"><img src="images/skillit-system.webp" alt="Skillit design system header showing palette, type scale and radius rules" width="1600" height="488" loading="lazy"></figure>
+        <div class="devices" data-reveal>
+          <div><div class="device island"><div class="screen"><img src="images/skillit-steps.webp" alt="Recipe steps tab with numbered instructions" width="402" height="874" loading="lazy"></div></div><p class="device-cap">Steps, one at a time</p></div>
+          <div><div class="device island"><div class="screen"><img src="images/skillit-ingredients.webp" alt="Ingredients tab with checkboxes" width="402" height="874" loading="lazy"></div></div><p class="device-cap">Check things off</p></div>
+          <div><div class="device island"><div class="screen"><img src="images/skillit-profile.webp" alt="Profile with streaks and badges" width="402" height="874" loading="lazy"></div></div><p class="device-cap">Progress you can see</p></div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <a class="next" href="#whwf" style="--next:#5b3a94"><div class="wrap"><span>Next project</span><strong>Women Helping Women</strong></div></a>
+</article>
+
+<!-- ================= 03 WHWF ================= -->
+<article class="case" id="whwf" hidden style="--ac:#5b3a94">
+  <div class="wrap">
+    <div class="case-bar"><a class="back" href="#work">All work</a><span class="count"><i></i>03 / 07</span></div>
+    <h1 class="loud long" data-reveal="mask">Women <span class="nw">Helping Women</span></h1>
+    <div class="case-intro">
+      <p class="lede">Two posters about passing strength from one woman to the next.</p>
+      <dl class="facts-list">
+        <div><dt>Type</dt><dd>Poster series, solo project</dd></div>
+        <div><dt>For</dt><dd>Women Helping Women Fund</dd></div>
+        <div><dt>Work</dt><dd>Illustration, lettering, layout</dd></div>
+      </dl>
+    </div>
+  </div>
+  <figure class="cover" data-reveal="img"><img src="images/whwf-fence.webp" alt="The Teach others they can poster clipped to a chain-link fence in a city" width="1800" height="1200"></figure>
+  <div class="wrap">
+    <section class="chap">
+      <div class="chap-text"><h2 class="loud">the idea</h2>
+        <p>The Women Helping Women Fund is about women lifting each other up. I wanted posters that show that idea instead of just saying it.</p>
+        <p>The first reimagines a classic "we can do it" pose, with hand-drawn lettering running down the arm: "teach others they can." The second shows one woman braiding another's hair, an everyday kind of support, with the line "share your power."</p></div>
+      <div class="chap-work">
+        <div class="duo">
+          <figure class="shot" data-reveal="img"><img src="images/whwf-teach.webp" alt="Purple illustrated poster of a woman flexing her arm with the words teach others they can" width="1200" height="1600" loading="lazy"></figure>
+          <figure class="shot" data-reveal="img"><img src="images/whwf-share.webp" alt="Purple illustrated poster of hands braiding hair with the words share your power" width="1200" height="1600" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+    <section class="chap">
+      <div class="chap-text"><h2 class="loud">the details</h2>
+        <p>One purple palette ties the series together, while a green sprig pulled from the fund's logo threads through both posters like a ribbon. All of the illustration and lettering is drawn by hand.</p></div>
+      <div class="chap-work"><blockquote>"Share your power."</blockquote></div>
+    </section>
+  </div>
+  <a class="next" href="#cleanaf" style="--next:#f7b319"><div class="wrap"><span>Next project</span><strong>Clean AF</strong></div></a>
+</article>
+
+<!-- ================= 04 CLEAN AF ================= -->
+<article class="case" id="cleanaf" hidden style="--ac:#c98f00">
+  <div class="wrap">
+    <div class="case-bar"><a class="back" href="#work">All work</a><span class="count"><i></i>04 / 07</span></div>
+    <h1 class="loud" data-reveal="mask">Clean AF</h1>
+    <div class="case-intro">
+      <p class="lede">A car detailing brand in Scottsdale, with a little road-trip swagger.</p>
+      <dl class="facts-list">
+        <div><dt>Type</dt><dd>Client project, 2025</dd></div>
+        <div><dt>Work</dt><dd>Logo suite, brand guide</dd></div>
+        <div><dt>In use</dt><dd>On the business's social media</dd></div>
+      </dl>
+    </div>
+  </div>
+  <figure class="cover" data-reveal="img"><img src="images/cleanaf-van.webp" alt="Vintage van in black and gold wearing the Clean AF logo" width="1800" height="1200"></figure>
+  <div class="wrap">
+    <section class="chap">
+      <div class="chap-text"><h2 class="loud">the brief</h2>
+        <p>Clean AF Scottsdale is a car detailing business. They needed a brand that felt bold, a little cheeky and unmistakably about cars, and that would hold up everywhere from a profile picture to a vehicle wrap.</p>
+        <p>I delivered a logo suite and a one-page brand guide covering logos, colors, pairings and type. The logo is now in use on their social media.</p></div>
+      <div class="chap-work"><figure class="shot panel" data-reveal="img"><img src="images/cleanaf-logos.webp" alt="Primary sunburst wheel logo, secondary wordmarks, and the AF logo mark" width="1580" height="355" loading="lazy"></figure></div>
+    </section>
+    <section class="chap">
+      <div class="chap-text"><h2 class="loud">a logo for every lane</h2>
+        <p>The primary logo is a wheel with a sunburst at its hub, a nod to the Arizona sun. Around it is a family of marks: a route-sign shield in three colorways, and a wordmark where the letters of "clean af" sit on a gear-shift pattern.</p>
+        <p>Three colors, golden rod, spartan red and off black, come with clear rules for which pairs have enough contrast to read.</p></div>
+      <div class="chap-work">
+        <figure class="shot panel" data-reveal="img"><img src="images/cleanaf-badges.webp" alt="The sunburst wheel logo next to the gear-shift clean af wordmark" width="1800" height="960" loading="lazy"></figure>
+        <figure class="shot panel" data-reveal="img"><img src="images/cleanaf-shields.webp" alt="Three route-sign shields reading Clean with the AF mark, in gold, black and red" width="1800" height="657" loading="lazy"></figure>
+        <div class="duo">
+          <figure class="shot panel" data-reveal="img"><img src="images/cleanaf-colors.webp" alt="Color blocks: off black, golden rod and spartan red" width="566" height="490" loading="lazy"></figure>
+          <figure class="shot panel" data-reveal="img"><img src="images/cleanaf-pairings.webp" alt="Approved and rejected color pairings for the AF mark" width="682" height="430" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+    <section class="chap">
+      <div class="chap-text"><h2 class="loud">thinking ahead</h2>
+        <p>The owners wanted to expand to San Diego, so I designed a concept for where the brand could go next: a branded van and merch like a patch cap. These are mockups, made to show how the identity could grow.</p></div>
+      <div class="chap-work">
+        <figure class="shot" data-reveal="img"><img src="images/cleanaf-cap.webp" alt="Denim cap with a classic car patch resting on red desert sand" width="1800" height="1200" loading="lazy"><figcaption>Concept merch: a patch cap.</figcaption></figure>
+        <figure class="shot panel" data-reveal="img" style="width:70%"><img src="images/cleanaf-car.webp" alt="Illustration of a classic car in black and gold with the AF mark on the wheel" width="670" height="305" loading="lazy"></figure>
+      </div>
+    </section>
+  </div>
+  <a class="next" href="#knrd" style="--next:#1f7a74"><div class="wrap"><span>Next project</span><strong>KNRD</strong></div></a>
+</article>
+
+<!-- ================= 05 KNRD ================= -->
+<article class="case" id="knrd" hidden style="--ac:#1f7a74">
+  <div class="wrap">
+    <div class="case-bar"><a class="back" href="#work">All work</a><span class="count"><i></i>05 / 07</span></div>
+    <h1 class="loud" data-reveal="mask">KNRD</h1>
+    <div class="case-intro">
+      <p class="lede">One family of hand-rendered fish, carried across a whole print campaign about protecting native species.</p>
+      <dl class="facts-list">
+        <div><dt>Type</dt><dd>Class project with real partners</dd></div>
+        <div><dt>Made for</dt><dd>Kalispel Tribe and the Pend Oreille recovery team</dd></div>
+        <div><dt>Work</dt><dd>Illustration, print design</dd></div>
+        <div><dt>Pieces</dt><dd>Rack cards, pop-up signs, banner, fold-out</dd></div>
+      </dl>
+    </div>
+  </div>
+  <figure class="cover" data-reveal="img"><img src="images/knrd-banner-street.webp" alt="Large blue banner with three illustrated trout hung on a fence outdoors" width="1800" height="936"></figure>
+  <div class="wrap">
+    <section class="chap">
+      <div class="chap-text"><h2 class="loud">the illustrations</h2>
+        <p>Everything starts with the fish. I illustrated each species by hand, from bull trout and westslope cutthroat to whitefish, suckers and pike, paying close attention to the spots, fins and colors that tell them apart.</p>
+        <p>Cropping in on tails and heads turned the same drawings into bold graphic shapes for the layouts.</p></div>
+      <div class="chap-work">
+        <figure class="shot" data-reveal="img"><img src="images/knrd-trout.webp" alt="Illustrated trout species with close-up crops of tails and heads" width="1800" height="911" loading="lazy"></figure>
+        <figure class="shot" data-reveal="img"><img src="images/knrd-fish.webp" alt="Illustrated pike, whitefish and sucker with close-up crops of fins and heads" width="1800" height="911" loading="lazy"></figure>
+      </div>
+    </section>
+    <section class="chap">
+      <div class="chap-text"><h2 class="loud">rack cards</h2>
+        <p>Two rack cards each spotlight one native fish. Big, layered type sits behind the illustration, and the back explains why the species matters and how to help protect it.</p>
+        <p>Red for westslope cutthroat, blue for bull trout, so each card is recognizable from across a room.</p></div>
+      <div class="chap-work">
+        <figure class="shot" data-reveal="img"><img src="images/knrd-rack-cutthroat.webp" alt="Red Westslope Cutthroat Trout rack card shown in hand, front and back" width="1800" height="1012" loading="lazy"></figure>
+        <figure class="shot" data-reveal="img"><img src="images/knrd-rack-bull.webp" alt="Blue Bull Trout rack card shown in hand, front and back" width="1800" height="1012" loading="lazy"></figure>
+      </div>
+    </section>
+    <section class="chap">
+      <div class="chap-text"><h2 class="loud">pop-up signs</h2>
+        <p>Tall pull-up signs scale the same idea up. The fish swims straight through the species name, so the letters and the illustration read as one image.</p></div>
+      <div class="chap-work">
+        <figure class="shot" data-reveal="img"><img src="images/knrd-signs.webp" alt="Bull trout and rainbow trout pop-up signs standing against a stone wall" width="1800" height="936" loading="lazy"></figure>
+        <div class="duo">
+          <figure class="shot" data-reveal="img"><img src="images/knrd-popup-bull.webp" alt="Red bull trout sign, front and back" width="1800" height="1124" loading="lazy"></figure>
+          <figure class="shot" data-reveal="img"><img src="images/knrd-popup-rainbow.webp" alt="Purple rainbow trout sign, front and back" width="1800" height="1124" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+    <section class="chap">
+      <div class="chap-text"><h2 class="loud">banner + fold-out</h2>
+        <p>The banner introduces the recovery team with three native fish swimming across it. The fold-out works as a field guide, comparing species side by side with sizes, key features and what to do if you catch one.</p></div>
+      <div class="chap-work">
+        <figure class="shot" data-reveal="img"><img src="images/knrd-banner.webp" alt="Blue banner with mountain whitefish, bull trout and westslope cutthroat trout and information about the recovery team" width="1800" height="957" loading="lazy"></figure>
+        <figure class="shot panel" data-reveal="img"><img src="images/knrd-foldout.webp" alt="Informational fold-out comparing native and invasive fish species with labels" width="1800" height="931" loading="lazy"></figure>
+      </div>
+    </section>
+    <section class="chap">
+      <div class="chap-text"><h2 class="loud">all together</h2>
+        <p>Side by side, every piece shares one illustration style, one set of colors and one voice, so the campaign feels like a single family wherever it shows up.</p></div>
+      <div class="chap-work"><figure class="shot" data-reveal="img"><img src="images/knrd-all.webp" alt="All campaign pieces together: banner, fold-out, rack cards and signs" width="1800" height="941" loading="lazy"></figure></div>
+    </section>
+  </div>
+  <a class="next" href="#indaba" style="--next:#5a46a8"><div class="wrap"><span>Next project</span><strong>Indaba Coffee</strong></div></a>
+</article>
+
+<!-- ================= 06 INDABA ================= -->
+<article class="case" id="indaba" hidden style="--ac:#5a46a8">
+  <div class="wrap">
+    <div class="case-bar"><a class="back" href="#work">All work</a><span class="count"><i></i>06 / 07</span></div>
+    <h1 class="loud long" data-reveal="mask">Indaba Coffee</h1>
+    <div class="case-intro">
+      <p class="lede">A social media proposal for a local coffee shop.</p>
+      <dl class="facts-list">
+        <div><dt>Type</dt><dd>Class project, pitched as a proposal</dd></div>
+        <div><dt>Work</dt><dd>Social design, art direction</dd></div>
+      </dl>
+    </div>
+  </div>
+  <div class="stage" data-reveal>
+    <img src="images/indaba-collab.webp" alt="Story post: Indaba x Angela Boulet over a cinnamon-topped iced drink with a purple butterfly" width="900" height="1600" style="width:clamp(10rem,18vw,16rem)">
+    <img src="images/indaba-shake-portraits.webp" alt="Story post with two circular portraits and the words shake your Boulet" width="900" height="1600" style="width:clamp(10rem,18vw,16rem);margin-top:clamp(0rem,4vw,3.5rem)">
+    <img src="images/indaba-shake.webp" alt="Story post with the drink against dark green and the words shake your Boulet curving around it" width="900" height="1600" style="width:clamp(10rem,18vw,16rem)">
+  </div>
+  <div class="wrap">
+    <section class="chap">
+      <div class="chap-text"><h2 class="loud">one drink, three ways</h2>
+        <p>For this class project, I designed social posts for Indaba Coffee, including a drink collaboration with Angela Boulet. The set takes one drink, "Shake your Boulet," and plays with it three ways: clean type over the drink, two portrait circles with a vertical wordmark, and a close crop against deep green with hand-drawn branches.</p></div>
+      <div class="chap-work"><blockquote>"Shake your Boulet."</blockquote></div>
+    </section>
+    <section class="chap">
+      <div class="chap-text"><h2 class="loud">around the shop</h2>
+        <p>The same system stretches to everyday posts: an Earth Day promotion and a new-location announcement. Each one had to feel like Indaba while still standing out in a busy feed.</p></div>
+      <div class="chap-work">
+        <div class="duo">
+          <figure class="shot" data-reveal="img"><img src="images/indaba-earthday.webp" alt="Square post: celebrate Earth Day with Indaba Coffee, 10% off drinks" width="1100" height="1100" loading="lazy"><figcaption>Earth Day promotion</figcaption></figure>
+          <figure class="shot" data-reveal="img"><img src="images/indaba-monroe.webp" alt="Square post: Monroe location, coming soon, over a photo of a bartender pouring" width="1300" height="1300" loading="lazy"><figcaption>New location announcement</figcaption></figure>
+        </div>
+      </div>
+    </section>
+  </div>
+  <a class="next" href="#whatsapp" style="--next:#3fa34d"><div class="wrap"><span>Next project</span><strong>WhatsApp, rethought</strong></div></a>
+</article>
+
+<!-- ================= 07 WHATSAPP ================= -->
+<article class="case" id="whatsapp" hidden style="--ac:#2e8b3e">
+  <div class="wrap">
+    <div class="case-bar"><a class="back" href="#work">All work</a><span class="count"><i></i>07 / 07</span></div>
+    <h1 class="loud long" data-reveal="mask">WhatsApp, rethought</h1>
+    <div class="case-intro">
+      <p class="lede">What if a messaging app felt as friendly as the people in it?</p>
+      <dl class="facts-list">
+        <div><dt>Type</dt><dd>UI study, class project, 2025</dd></div>
+        <div><dt>Work</dt><dd>UI design, prototyping</dd></div>
+        <div><dt>Tools</dt><dd>Figma</dd></div>
+      </dl>
+    </div>
+  </div>
+  <div class="stage" data-reveal>
+    <div class="device"><div class="screen"><img src="images/whatsapp-login.webp" alt="Login screen with Google, Facebook, mobile and email options" width="540" height="1170"></div></div>
+    <div class="device"><div class="screen"><img src="images/whatsapp-onboarding.webp" alt="Onboarding screen: Connect anytime, with an illustrated person on a phone" width="540" height="1170"></div></div>
+    <div class="device"><div class="screen"><img src="images/whatsapp-chats.webp" alt="Chats screen with a search bar, filters and conversations" width="540" height="1170"></div></div>
+    <div class="device"><div class="screen"><img src="images/whatsapp-home.webp" alt="Home screen with status, missed calls, groups and shortcuts" width="540" height="1170"></div></div>
+  </div>
+  <div class="wrap">
+    <section class="chap">
+      <div class="chap-text"><h2 class="loud">the study</h2>
+        <p>A UI redesign of WhatsApp, taken from low-fidelity wireframes to a clickable prototype. I gave the app a soft green system, a friendly illustrated onboarding ("Connect anytime, with anyone, anywhere") and clear screens for chats, calls and communities.</p></div>
+      <div class="chap-work"><blockquote>"Connect anytime, with anyone, anywhere."</blockquote></div>
+    </section>
+    <section class="chap">
+      <div class="chap-text"><h2 class="loud">the prototype</h2>
+        <p>The prototype walks through the whole first-time experience: logging in, choosing location and notification settings, and landing on a home screen with missed calls and groups at a glance.</p></div>
+      <div class="chap-work">
+        <div class="devices" data-reveal>
+          <div><div class="device"><div class="screen"><video src="images/whatsapp-prototype.mp4" poster="images/whatsapp-poster.webp" width="360" height="780" muted loop playsinline autoplay preload="metadata" aria-label="Screen recording of the clickable prototype"></video></div></div><p class="device-cap">The prototype, clicked through</p></div>
+          <div><div class="device"><div class="screen"><img src="images/whatsapp-location.webp" alt="Location services settings screen" width="540" height="1170" loading="lazy"></div></div><p class="device-cap">Settings, kept simple</p></div>
+          <div><div class="device"><div class="screen"><img src="images/whatsapp-community.webp" alt="Community screen with an illustration and a New community button" width="540" height="1170" loading="lazy"></div></div><p class="device-cap">Communities</p></div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <a class="next" href="#grain" style="--next:#eb5844"><div class="wrap"><span>Back to the start</span><strong>GRAIN</strong></div></a>
+</article>
+
+</main>
+
+<div class="peek" id="peek" aria-hidden="true"><img alt="" src="data:image/gif;base64,R0lGODlhAQABAAAAACw="><div class="peek-note" id="peekNote"></div></div>
+
+<dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+  <div class="lb-bar"><span id="lbCount"></span><button type="button" id="lbClose">Close</button></div>
+  <div class="lb-img"><img id="lbImg" alt=""></div>
+  <p class="lb-cap" id="lbCap"></p>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
